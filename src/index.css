@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Fira+Code:wght@400;500&display=swap');
+@import "katex/dist/katex.min.css";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Lora", serif;
+  --font-mono: "Fira Code", monospace;
+  
+  --color-paper-light: #FDFBF7;
+  --color-paper-neutral: #F5F2EA;
+  --color-paper-border: #E8E2D4;
+  
+  --color-paper-dark: #1C1B19;
+  --color-paper-darker: #141311;
+  --color-paper-dark-border: #2E2C28;
+}
+
+html {
+  scroll-behavior: smooth;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Force hardware compositing layers on crucial transition frames */
+.gpu-accelerated {
+  transform: translate3d(0, 0, 0);
+  backface-visibility: hidden;
+  perspective: 1000px;
+  will-change: transform, opacity;
+}
+
+/* Classic Ruled notebook paper lines background styled class */
+.bg-notebook-ruled {
+  background-size: 100% 28px;
+  background-image: linear-gradient(rgba(37, 99, 235, 0.04) 1px, transparent 1px);
+}
+
+.bg-notebook-ruled-dark {
+  background-size: 100% 28px;
+  background-image: linear-gradient(rgba(245, 158, 11, 0.04) 1px, transparent 1px);
+}
+
+/* Grid overlay background */
+.bg-notebook-grid {
+  background-size: 24px 24px;
+  background-image: 
+    linear-gradient(to right, rgba(139, 92, 26, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(139, 92, 26, 0.03) 1px, transparent 1px);
+}
+
+.bg-notebook-grid-dark {
+  background-size: 24px 24px;
+  background-image: 
+    linear-gradient(to right, rgba(245, 158, 11, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(245, 158, 11, 0.02) 1px, transparent 1px);
+}
+
+/* Notebook left-side margin binder line */
+.notebook-binder-line {
+  position: relative;
+}
+.notebook-binder-line::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 40px;
+  width: 1.5px;
+  background-color: rgba(239, 68, 68, 0.25); /* Faint pink student draft helper margin line */
+  pointer-events: none;
+}
+
+/* Premium styling for KaTeX math container scroll */
+.katex-display {
+  display: block;
+  margin: 0.6em 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.5em 0;
+}
+
+.katex-html {
+  white-space: nowrap;
+}
+
+/* Smooth elegant classroom transitions */
+.classroom-card {
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Elegant scrollbar standard definitions */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 26, 0.15);
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(139, 92, 26, 0.35);
+}
+
+/* Gravitational Ambient Glow Ripple Animations for God-Mode AI Solver Zone */
+@keyframes gravitationalPulse {
+  0% {
+    box-shadow: 0 0 25px 2px rgba(217, 164, 65, 0.1), inset 0 0 15px rgba(217, 164, 65, 0.04);
+    border-color: rgba(217, 164, 65, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 45px 12px rgba(217, 164, 65, 0.3), inset 0 0 25px rgba(217, 164, 65, 0.1);
+    border-color: rgba(217, 164, 65, 0.85);
+  }
+  100% {
+    box-shadow: 0 0 25px 2px rgba(217, 164, 65, 0.1), inset 0 0 15px rgba(217, 164, 65, 0.04);
+    border-color: rgba(217, 164, 65, 0.45);
+  }
+}
+
+@keyframes flowWaves {
+  0%, 100% {
+    background-position: 0% 50%, 0% 0%;
+  }
+  50% {
+    background-position: 100% 50%, 10px 10px;
+  }
+}
+
+.ai-glow-activated {
+  animation: gravitationalPulse 4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  background-size: 200% 200%, 24px 24px !important;
+}
+
+.ai-glow-pulse-slow {
+  animation: pulse-slow 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse-slow {
+  0%, 100% {
+    opacity: 0.65;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.03);
+  }
+}
+

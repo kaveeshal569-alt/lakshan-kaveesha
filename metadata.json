@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Math AI",
+  "description": "An advanced, world-class premium math solving and tutoring engine providing warm, lecturer-style step-by-step mathematical reasoning, beautiful LaTeX formula representations, and interactive graphing charts.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
